@@ -1,1 +1,1 @@
-Welcome to the selfbot wiki!
+# Installing python

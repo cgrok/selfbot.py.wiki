@@ -29,7 +29,7 @@ Now that you have python installed, you are good to go. Follow the steps below f
 ## Errors
 
 #### Does your terminal say `IMPROPER TOKEN PASSED`?
-You entered an incorrect token. Go to your `config.json` file in the `data` folder and fix your token.
+You entered an incorrect token. Go to your `config.json` file in the `data` folder and re-enter and fix up your token.
 
 #### Does your terminal says something about `SSH CERTIFICATE`?
-This error only occurs for people on macs that run python 3.6. To fix it navigate to your Applications/Python 3.6/ folder and double click the Install Certificates.command.
+This error only occurs for people on macs that run python 3.6. To fix it navigate to your `Applications/Python 3.6/` folder and double click the `Install Certificates.command`

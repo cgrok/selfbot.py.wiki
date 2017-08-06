@@ -1,5 +1,5 @@
 
-[!](https://i.imgur.com/POFQ8gF.png)
+![](https://i.imgur.com/POFQ8gF.png)
 ## Installing Python
 
 This is a self-bot written in the python programming language. So if you don't already have python correctly installed, you must install it. 

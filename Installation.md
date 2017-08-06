@@ -27,7 +27,7 @@ Now that you have python installed, you are good to go. Follow the steps below f
 5. Find "token" under "key"
 6. Copy the text in quotes on the same row
 
-### ***Errors__***
+### ***Errors***
 
 #### Does your terminal say `IMPROPER TOKEN PASSED`?
 You entered an incorrect token. Go to your `config.json` file in the `data` folder and fix your token.

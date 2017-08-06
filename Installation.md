@@ -6,7 +6,9 @@ This is a self-bot written in the python programming language. So if you don't a
 
 ![](https://i.imgur.com/POFQ8gF.png)
 
-### ***Steps to Installing the Self-Bot***
+## Installing the self-bot
+
+Now that you have python installed, you are good to go. Follow the steps below for a successful installation.
 
 1. Download the selfbot from the github page.
 2. Extract the zip file to the desktop or wherever you want.

@@ -2,7 +2,7 @@
 
 ## Python
 
-This is a self-bot written in the python programming language. So if you don't already have python correctly installed, you must install it. The image below shows the correct setup of the installation wizard for installing python. You *must* tick `add to path` so that you can use it in your terminal. Make sure you go with the recommended options it installs `pip` for you. 
+This is a self-bot written in the python programming language. So if you don't already have python correctly installed, you must install it. The image below shows the correct setup of the installation wizard for installing python. You *must* tick `add to path` so that you can use it in your terminal. Make sure you go with the recommended options as it installs `pip` for you. 
 
 
 ## Installing the self-bot

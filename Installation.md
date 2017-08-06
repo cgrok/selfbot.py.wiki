@@ -1,6 +1,6 @@
 
 
-## Installing Python
+## Python
 
 This is a self-bot written in the python programming language. So if you don't already have python correctly installed, you must install it. The image below shows the correct setup of the installation wizard for installing python. You *must* tick `add to path` so that you can use it in your terminal. Make sure you go with the recommended options it installs `pip` for you. 
 
@@ -26,7 +26,7 @@ Now that you have python installed, you are good to go. Follow the steps below f
 5. Find "token" under "key"
 6. Copy the text in quotes on the same row
 
-### ***Errors***
+## Errors
 
 #### Does your terminal say `IMPROPER TOKEN PASSED`?
 You entered an incorrect token. Go to your `config.json` file in the `data` folder and fix your token.

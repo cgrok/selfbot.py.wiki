@@ -8,4 +8,4 @@ For this to work you will need to make a Github account (If you don't have one a
 
 ### Heroku Account
 
-After making a Github account, you need to make a Heroku account. Make one at https://heroku.com/
+After making a Github account, you need to make a Heroku account. Make one at https://heroku.com/ and then follow the steps below: 

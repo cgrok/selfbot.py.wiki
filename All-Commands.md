@@ -40,7 +40,10 @@
 | charinfo | Shows you information about a number of characters |
 | coinflip | Flips a coin |
 | embed | Embed complex rich embeds |
-| google |  |
+| google | Searches google and gives you top result |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 |  |  |
 |  |  |
@@ -50,7 +53,7 @@
 jr       Shows you information about a number of characters
 jr       Flips a coin
 jr          as the bot
-jr         Searches google and gives you top result
+jr         
 jr nickname       Change your nickname on a server
 jr quote          Quote someone's message by ID
 jr raw            Get the raw content of someones message!

@@ -32,3 +32,4 @@
 |  |  |
 |  |  |--->
 
+More will be added soon, there is a couple more built-in cogs that isn't listed

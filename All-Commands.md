@@ -41,23 +41,23 @@
 | coinflip | Flips a coin |
 | embed | Embed complex rich embeds |
 | google | Searches google and gives you top result |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| nickname | Change your nickname on a server |
+| quote | Quote someone's message by Message ID|
+| raw | Get the raw content of someones message! |
+| source | See the source code for any command |
+| translate | Translate text! |
+| youtube | Search for videos on YouTube |
 
-<!---
-jr       Shows you information about a number of characters
-jr       Flips a coin
-jr          as the bot
-jr         
-jr nickname       Change your nickname on a server
-jr quote          Quote someone's message by ID
-jr raw            Get the raw content of someones message!
-jr source         See the source code for any command
-jr translate      Translate text!
-jr youtube        Search for videos on YouTube--->
-More will be added soon, there is a couple more built-in cogs that isn't listed
+### Bot Related:
+
+| Command | Description |
+| ------------- | ------------- |
+| ping | Pong! Check your response time |
+| restart | Restarts the selfbot |
+| presence | Change your discord game/stream! |
+| coglist | See unloaded and loaded cogs! |
+| eval | Run python scripts on discord! |
+| say  | Say something as the bot |
+| reload | Reloads a module |
+| load | Loads a module |
+| unload | Unloads a module |

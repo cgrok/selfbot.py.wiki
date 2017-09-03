@@ -14,7 +14,7 @@ After making a Github account, you need to make a Heroku account. Make one at ht
 
 1. Create a python application on Heroku (this is pretty straightforward)
 2. Go to your application settings and find the `config vars` section. 
-3. Create a config variable, name the key to be `TOKEN` and the value to be your discord token
+3. Create a config variable, name the key to be `TOKEN` and the value to be your [discord token](https://github.com/verixx/selfbot/wiki#retrieving-your-token) 
 4. Find the `deploy` section on your applications dashboard.
 5. In deploy method, click on the GitHub option and link your Github account to Heroku.
 6. Now select the forked repository and click `deploy application`

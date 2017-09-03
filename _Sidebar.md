@@ -4,6 +4,6 @@
 [[Heroku]]
 
 # Commands
-[[All Commands]]
+[Overview](https://github.com/verixx/selfbot/wiki/Commands overview) 
 
 [[Detailed Commands]]

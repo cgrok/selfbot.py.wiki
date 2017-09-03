@@ -17,7 +17,7 @@ Now that you have python installed, you are good to go. Follow the steps below f
 6. Run the bot with `python bot.py` or on mac `python3 bot.py`
 7. Enter your token and prefix in the wizard.
 
-### ***Retrieving your token***
+## Retrieving your token
 
 1. Open Discord
 2. Press Ctrl+Shift+i

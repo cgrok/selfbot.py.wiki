@@ -1,2 +1,9 @@
-### selfbot.py
-Here you can find information on installation, commands and how to make your own cogs. 
+# Setting Up
+[[Main]]
+
+[[Heroku]]
+
+# Commands
+[[All Commands]]
+
+[[Detailed Commands]]

@@ -1,5 +1,5 @@
 # Setting Up
-[[Main]]
+[Hosting on your own PC](https://github.com/verixx/wiki) 
 
 [[Heroku]]
 

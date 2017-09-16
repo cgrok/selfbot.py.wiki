@@ -26,6 +26,7 @@ Now that you have python installed, you are good to go. Follow the steps below f
 5. Find "token" under "key"
 6. Copy the text in quotes on the same row
 7. Remove the quotes in Heroku
+
 ### Android
 1. Download [this](https://play.google.com/store/apps/details?id=ai.agusibrahim.xhrlog) from the Google Play Store
 2. Press the `>` icon at the top right
@@ -42,8 +43,10 @@ REAP:{"token":"your token here"}
 8. Remove the quotes in Heroku
 
 ###iOS
+
 We have not found a working solution yet. If you found one, inform us in our Discord Server! 
-## Errors
+
+### Errors
 
 #### Does your terminal say `IMPROPER TOKEN PASSED`?
 You entered an incorrect token. Go to your `config.json` file in the `data` folder and re-enter and fix up your token.

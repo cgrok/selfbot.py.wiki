@@ -42,12 +42,10 @@ REAP:{"token":"your token here"}
 7. Copy your token
 8. Remove the quotes in Heroku
 
-###iOS
-
+### iOS
 We have not found a working solution yet. If you found one, inform us in our Discord Server! 
 
 ### Errors
-
 #### Does your terminal say `IMPROPER TOKEN PASSED`?
 You entered an incorrect token. Go to your `config.json` file in the `data` folder and re-enter and fix up your token.
 

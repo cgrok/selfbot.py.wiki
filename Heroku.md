@@ -22,3 +22,5 @@ After making a Github account, you need to make a Heroku account. Make one at ht
 8. If you want, you can go over and check the application logs to see if everything is running smoothly.
 
 Now you should be done. Go over to discord and try it out!
+
+If you do use the selfbot, a star on this repository is appreciated ;)

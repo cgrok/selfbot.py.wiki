@@ -14,7 +14,7 @@ Now that you have python installed, you are good to go. Follow the steps below f
 3. Open your terminal or cmd.
 4. Navigate to the bot folder. i.e `cd desktop/selfbot-master`
 5. Install all the requirements: `pip install -r requirements.txt`
-6. Run the bot with `python bot.py` or on mac `python3 bot.py`
+6. Run the bot with `python selfbot.py` or on mac `python3 selfbot.py`
 7. Enter your token and prefix in the wizard.
 
 ## Retrieving your token

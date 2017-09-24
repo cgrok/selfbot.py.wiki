@@ -1,0 +1,23 @@
+## PC
+1. Open Discord, the Web App works too
+2. Press Ctrl+Shift+i
+3. Click "Application" tab
+4. Expand Storage > Local Storage > <https://discordapp.com/>
+5. Find "token" under "key"
+6. Copy the text in quotes on the same row
+7. Remove the quotes in Heroku
+
+## Android
+1. Download [this](https://play.google.com/store/apps/details?id=ai.agusibrahim.xhrlog) from the Google Play Store
+2. Press the `>` icon at the top right
+3. Type in `discordapp.com/login`
+4. Log in
+5. Press the 3 dots at the top right and click `XHR Logs`
+6. You should see this
+```
+REQ:https://discordapp.com/api/v6/auth/mfa/totp
+ARG:{"0":{"isTrusted":true}}
+REAP:{"token":"your token here"} 
+```
+7. Copy your token
+8. Remove the quotes in Heroku

@@ -1,5 +1,5 @@
 # Setting Up
-[Hosting on your own PC](https://github.com/verixx/selfbot.py/wiki) 
+[[Hosting on your own PC]]
 
 [[Heroku]]
 

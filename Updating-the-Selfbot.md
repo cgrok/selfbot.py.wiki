@@ -1,5 +1,5 @@
 # Heroku
-1. Delete your current Github Fork of the selfbot (Go to https://github.com/yourusername/selfbot.py/settings and scroll to the bottom)
+1. Delete your current Github Fork of the selfbot (Go to `https://github.com/yourusername/selfbot.py/settings` and scroll to the bottom)
 2. Fork the [repository](https://www.github.com/verixx/selfbot.py/fork) again.
 3. Go to [Heroku](https://dashboard.heroku.com/apps)
 4. Enter your application and click `Deploy`

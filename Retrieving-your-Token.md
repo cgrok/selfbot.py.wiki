@@ -22,5 +22,5 @@ REAP:{"token":"your token here"}
 7. Copy your token
 8. Remove the quotes if using [[Heroku]]
 
-### iOS
+## iOS
 We have not found a working solution yet. If you found one, inform us in our Discord Server! 

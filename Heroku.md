@@ -24,3 +24,4 @@ After making a Github account, you need to make a Heroku account. Make one at ht
 Now you should be done. Go over to discord and try it out!
 
 If you do use the selfbot, a star on this repository is appreciated ;)
+Join the support server [here](https://discord.gg/pmQSbAd) for fun and a special role!

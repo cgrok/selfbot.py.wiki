@@ -3,6 +3,10 @@
 
 [[Heroku]]
 
+[[Retrieving your Token]]
+
+[[Possible Errors]]
+
 [[Updating the Selfbot]]
 
 # Commands

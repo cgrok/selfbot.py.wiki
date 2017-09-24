@@ -14,7 +14,7 @@
 4. Log in
 5. Press the 3 dots at the top right and click `XHR Logs`
 6. You should see this
-```
+```elm
 REQ:https://discordapp.com/api/v6/auth/mfa/totp
 ARG:{"0":{"isTrusted":true}}
 REAP:{"token":"your token here"} 

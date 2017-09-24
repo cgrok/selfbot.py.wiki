@@ -3,7 +3,7 @@
 
 [[Heroku]]
 
-[Updating the Selfbot]
+[[Updating the Selfbot]]
 
 # Commands
 [Overview](https://github.com/verixx/selfbot/wiki/Commands-Overview) 

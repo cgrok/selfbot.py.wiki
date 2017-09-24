@@ -1,1 +1,1 @@
-## Need help? Join our [Discord Server](https://discord.gg/pmQSbAd)
+### Need help? Join our [Discord Server](https://discord.gg/pmQSbAd)

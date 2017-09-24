@@ -10,6 +10,8 @@
 
 [[Updating the Selfbot]]
 
+[[Installing Cogs]]
+
 ### Commands
 [Overview](https://github.com/verixx/selfbot/wiki/Commands-Overview) 
 

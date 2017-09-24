@@ -1,7 +1,7 @@
 ## PC
 1. Open Discord, the Web App works too
 2. Press Ctrl+Shift+i
-3. Click "Application" tab
+3. Click "Application" tab (Click the 2 arrows on the right if you can't find it)
 4. Expand Storage > Local Storage > <https://discordapp.com/>
 5. Find "token" under "key"
 6. Copy the text in quotes on the same row

@@ -1,3 +1,4 @@
+## Wiki Index
 ### Setting Up
 [[Hosting on your own PC]]
 

@@ -5,7 +5,7 @@
 4. Expand Storage > Local Storage > <https://discordapp.com/>
 5. Find "token" under "key"
 6. Copy the text in quotes on the same row
-7. Remove the quotes in Heroku
+7. Remove the quotes if using [[Heroku]]
 
 ## Android
 1. Download [this](https://play.google.com/store/apps/details?id=ai.agusibrahim.xhrlog) from the Google Play Store
